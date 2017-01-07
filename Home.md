@@ -1,8 +1,8 @@
 ## **Project PiMaa Web**
 
-This repository hosts the Web server and interface for RapidFTR. It is built using Ruby on Rails.
+This repository hosts the Web server, interface, sensor libraries for Project PiMaa. It's mostly built on Python. 
 
-The wiki contains documentation for Contributors. For help as an Implementor deploying RapidFTR for an emergency, check the Guides.
+The wiki contains documentation for Contributors. For help as an Implementor deploying a new PiMaa Node for an emergency, check the Guides.
 
 ## **About Project Pimaa**
 
